@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <div class="game-container">
+        <header class="game-header">
+            <div class="level-indicator">Level <span id="current-level">1</span></div>
+            <h1>Guess the Number</h1>
+            <div class="score-board">Score: <span id="current-score">0</span></div>
+        </header>
+
+        <main class="game-content">
+            <div class="info-panel">
+                <p>Range: <span id="min-range">1</span> - <span id="max-range">50</span></p>
+                <p>Attempts Left: <span id="attempts-left">10</span></p>
+            </div>
+
+            <div class="feedback-area" id="feedback-area">
+                <p class="feedback-text" id="feedback-text">Make your first guess!</p>
+            </div>
+
+            <div class="input-section">
+                <input type="number" id="guess-input" placeholder="Enter number..." autocomplete="off">
+                <button id="guess-btn">Guess</button>
+            </div>
+        </main>
+
+        <div id="game-overlay" class="overlay hidden">
+            <div class="modal">
+                <h2 id="overlay-title">Game Over</h2>
+                <p id="overlay-message">You ran out of attempts.</p>
+                <button id="restart-btn">Try Again</button>
+                <button id="next-level-btn" class="hidden">Next Level</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
